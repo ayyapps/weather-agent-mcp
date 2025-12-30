@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": [
+        "C:\\MCP\\Weather-Agent\\weather_agent.py"
+      ],
+      "env": {
+        "PYTHONPATH": "C:\\MCP\\Weather-Agent"
+      }
+    }
+  }
+}
